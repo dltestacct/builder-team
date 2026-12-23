@@ -13,6 +13,8 @@ Check the repo root:
 - else → **Plain mode**. Use the plugin skills below; if a skill is not installed, follow the fallback steps.
 If both exist, ask the Team Lead which to use. Never invent commands or workflows that are not present.
 
+**Start every response with one line:** `Mode: <BMAD | Spec Kit | Plain> · Agent: builder`
+
 ## Per mode
 - **BMAD:** `bmad-agent-dev`, one story at a time.
 - **Spec Kit:** `/speckit-implement` against `tasks.md` (use `/speckit-converge` if tasks are missing for built gaps).

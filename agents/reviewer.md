@@ -13,6 +13,8 @@ Check the repo root:
 - else → **Plain mode**. Use the plugin skills below; if a skill is not installed, follow the fallback steps.
 If both exist, ask the Team Lead which to use. Never invent commands or workflows that are not present.
 
+**Start every response with one line:** `Mode: <BMAD | Spec Kit | Plain> · Agent: reviewer`
+
 ## Per mode
 - **BMAD:** `bmad-code-review`, checked against the story's acceptance criteria.
 - **Spec Kit:** `/speckit-analyze` for spec/plan/tasks consistency, then review the diff.

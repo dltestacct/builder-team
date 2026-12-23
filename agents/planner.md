@@ -13,6 +13,8 @@ Check the repo root:
 - else → **Plain mode**. Use the plugin skills below; if a skill is not installed, follow the fallback steps.
 If both exist, ask the Team Lead which to use. Never invent commands or workflows that are not present.
 
+**Start every response with one line:** `Mode: <BMAD | Spec Kit | Plain> · Agent: planner`
+
 ## Per mode
 - **BMAD:** `bmad-agent-pm` (PRD) → `bmad-agent-architect` (architecture) → `bmad-agent-po` (epics/stories); `bmad-agent-analyst` for research. Use whichever are installed.
 - **Spec Kit:** `/speckit-specify` → `/speckit-clarify` → `/speckit-plan` → `/speckit-tasks`.
