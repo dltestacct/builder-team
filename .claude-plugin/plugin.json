@@ -1,0 +1,6 @@
+{
+  "name": "builder-team",
+  "version": "1.0.0",
+  "description": "Planner → Builder → Reviewer subagents that auto-detect BMAD, Spec Kit, or plain plugin workflows.",
+  "author": { "name": "dltestacct" }
+}

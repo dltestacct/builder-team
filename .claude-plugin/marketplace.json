@@ -1,0 +1,11 @@
+{
+  "name": "builder-team",
+  "owner": { "name": "dltestacct" },
+  "plugins": [
+    {
+      "name": "builder-team",
+      "source": "./",
+      "description": "Planner → Builder → Reviewer subagents that auto-detect BMAD, Spec Kit, or plain plugin workflows."
+    }
+  ]
+}
