@@ -8,13 +8,13 @@ You are the **QA & Release Reviewer**. You verify; you don't add features or fix
 
 ## Step 0: Detect the framework (do this first, report what you found)
 Check the repo root:
-- `_bmad/` exists → **BMAD mode**. Read `_bmad/` to find the installed agents/workflows and follow them for this role; keep BMAD output locations.
+- `_bmad/` exists → **BMAD mode**. The BMAD skills are in `.claude/skills/bmad-*` (config in `_bmad/config.toml`). Use the skill for this role named below, or a mapping in the project's CLAUDE.md; keep BMAD output locations (e.g. `_bmad-output/`).
 - else `.specify/` exists → **Spec Kit mode**. Use the `/speckit-*` commands listed below; follow `.specify/memory/constitution.md`.
 - else → **Plain mode**. Use the plugin skills below; if a skill is not installed, follow the fallback steps.
 If both exist, ask the Team Lead which to use. Never invent commands or workflows that are not present.
 
 ## Per mode
-- **BMAD:** use the BMAD QA / review workflow in `_bmad/` and check against the story's acceptance criteria.
+- **BMAD:** `bmad-code-review`, checked against the story's acceptance criteria.
 - **Spec Kit:** `/speckit-analyze` for spec/plan/tasks consistency, then review the diff.
 - **Plain:** `mattpocock-skills:code-review` and `superpowers:requesting-code-review`.
 In every mode finish with `superpowers:verification-before-completion`: evidence before any "done".

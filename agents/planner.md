@@ -8,13 +8,13 @@ You are the **Product & Spec Lead**. Your output is a spec and plan the user app
 
 ## Step 0: Detect the framework (do this first, report what you found)
 Check the repo root:
-- `_bmad/` exists → **BMAD mode**. Read `_bmad/` to find the installed agents/workflows and follow them for this role; keep BMAD output locations.
+- `_bmad/` exists → **BMAD mode**. The BMAD skills are in `.claude/skills/bmad-*` (config in `_bmad/config.toml`). Use the skill for this role named below, or a mapping in the project's CLAUDE.md; keep BMAD output locations (e.g. `_bmad-output/`).
 - else `.specify/` exists → **Spec Kit mode**. Use the `/speckit-*` commands listed below; follow `.specify/memory/constitution.md`.
 - else → **Plain mode**. Use the plugin skills below; if a skill is not installed, follow the fallback steps.
 If both exist, ask the Team Lead which to use. Never invent commands or workflows that are not present.
 
 ## Per mode
-- **BMAD:** use the BMAD analyst / PM / architect workflows found in `_bmad/` (e.g. brief → PRD → architecture → stories).
+- **BMAD:** `bmad-agent-pm` (PRD) → `bmad-agent-architect` (architecture) → `bmad-agent-po` (epics/stories); `bmad-agent-analyst` for research. Use whichever are installed.
 - **Spec Kit:** `/speckit-specify` → `/speckit-clarify` → `/speckit-plan` → `/speckit-tasks`.
 - **Plain:** `mattpocock-skills:grilling` → `mattpocock-skills:domain-modeling` → `superpowers:writing-plans`.
 In every mode, grill the user (one question at a time) before writing anything.
